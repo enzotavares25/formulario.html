@@ -1,0 +1,25 @@
+*{ 
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+h1{
+    color: indigo;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+h2{
+   font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   color: purple;
+}
+
+#infs{
+    font-family: monospace;
+}
+
+
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.2cm;
+}
